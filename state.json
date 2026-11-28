@@ -1,5 +1,21 @@
 {
- "avisos": {},
+ "avisos": {
+  "722802|NI|2026-11-29": {
+   "descripcion": "Visibilidad: 200 m.",
+   "en_vigor_notificado": false,
+   "expires": "2026-11-29T09:59:59+01:00",
+   "fen_cod": "NI",
+   "fenomeno": "Visibilidad",
+   "msg_type": "Alert",
+   "nivel": "amarillo",
+   "onset": "2026-11-29T00:00:00+01:00",
+   "probabilidad": "40%-70%",
+   "rivas": "",
+   "valor": "200 m",
+   "zona": "722802",
+   "zona_nombre": "Metropolitana y Henares"
+  }
+ },
  "embalses": {
   "cuenca_url": "https://www.embalses.net/cuenca-3-tajo.html",
   "embalses": [
@@ -245,6 +261,16 @@
    "tipo": "resumen",
    "titulo": "RIV-Alert · RESUMEN · peor nivel: NORMALIDAD",
    "ts": "2026-11-18T09:34:54.500583+00:00"
+  },
+  {
+   "nivel": "amarillo",
+   "para": [
+    "jefes"
+   ],
+   "texto": "Zona AEMET: Metropolitana y Henares (la de Rivas)\nUmbral del aviso: 200 m\nDesde dom 29/11 00:00 hasta dom 29/11 09:59\nProbabilidad: 40%-70%\nVisibilidad: 200 m.",
+   "tipo": "aemet",
+   "titulo": "RIV-Alert AMARILLO · Visibilidad · MAÑANA",
+   "ts": "2026-11-28T17:30:59.385135+00:00"
   }
  ],
  "incendios": {
@@ -285,8 +311,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": null,
-  "fuente": "AEMET (oficial)"
+  "error": "AEMET: HTTPError: HTTP Error 429: Too Many Requests",
+  "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
   "AR13": {
@@ -307,7 +333,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -315,7 +341,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.499
+   "valor": 0.501
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -349,7 +375,7 @@
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -357,13 +383,13 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.604
+   "valor": 558.602
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -371,13 +397,13 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.272
+   "valor": 587.273
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -385,7 +411,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.25
+   "valor": 0.26
   },
   "R051": {
    "desc": "Jarama en Algete",
@@ -399,7 +425,7 @@
     2.15
    ],
    "unidad": "m",
-   "valor": 0.557
+   "valor": 0.558
   },
   "R061": {
    "desc": "Henares en Humanes",
@@ -413,7 +439,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.674
+   "valor": 0.683
   }
  },
  "rios_fallos": 0,
