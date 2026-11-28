@@ -31,30 +31,30 @@
    {
     "desembalse": 0.65,
     "desembalse_antes": 0.65,
-    "desembalse_fecha": "2026-11-28T19:30:00",
+    "desembalse_fecha": "2026-11-28T20:30:00",
     "desembalse_tend": "estable",
     "nombre": "Santillana",
     "rio": "Manzanares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 55.0,
     "semana_pct": 60.44,
-    "tr_fecha": "2026-11-28T20:00:00",
+    "tr_fecha": "2026-11-28T20:45:00",
     "tr_hm3": 56.03,
     "tr_pct": 61.51,
     "tramo": "manzanares",
     "url": "https://www.embalses.net/pantano-1013-santillana.html"
    },
    {
-    "desembalse": 0.96,
-    "desembalse_antes": 0.98,
-    "desembalse_fecha": "2026-11-28T19:30:00",
+    "desembalse": 0.97,
+    "desembalse_antes": 0.99,
+    "desembalse_fecha": "2026-11-28T20:30:00",
     "desembalse_tend": "estable",
     "nombre": "El Pardo",
     "rio": "Manzanares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 13.0,
     "semana_pct": 30.23,
-    "tr_fecha": "2026-11-28T20:00:00",
+    "tr_fecha": "2026-11-28T21:00:00",
     "tr_hm3": 13.65,
     "tr_pct": 31.75,
     "tramo": "manzanares",
@@ -63,14 +63,14 @@
    {
     "desembalse": 0.44,
     "desembalse_antes": 0.43,
-    "desembalse_fecha": "2026-11-28T19:45:00",
+    "desembalse_fecha": "2026-11-28T20:45:00",
     "desembalse_tend": "estable",
     "nombre": "El Vado",
     "rio": "Jarama",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 17.0,
     "semana_pct": 30.36,
-    "tr_fecha": "2026-11-28T20:00:00",
+    "tr_fecha": "2026-11-28T21:00:00",
     "tr_hm3": 18.75,
     "tr_pct": 33.67,
     "tramo": "jarama",
@@ -109,9 +109,9 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 12.0,
     "semana_pct": 52.17,
-    "tr_fecha": "2026-11-28T20:15:00",
-    "tr_hm3": 12.29,
-    "tr_pct": 54.89,
+    "tr_fecha": "2026-11-28T21:15:00",
+    "tr_hm3": 12.34,
+    "tr_pct": 55.11,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1219-el-villar.html"
    },
@@ -121,8 +121,8 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 271.0,
     "semana_pct": 63.62,
-    "tr_fecha": "2026-11-28T19:45:00",
-    "tr_hm3": 270.3,
+    "tr_fecha": "2026-11-28T21:15:00",
+    "tr_hm3": 270.28,
     "tr_pct": 63.45,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-908-el-atazar.html"
@@ -133,7 +133,7 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 34.0,
     "semana_pct": 82.93,
-    "tr_fecha": "2026-11-28T20:00:00",
+    "tr_fecha": "2026-11-28T21:00:00",
     "tr_hm3": 34.88,
     "tr_pct": 84.37,
     "tramo": "jarama",
@@ -142,23 +142,23 @@
    {
     "desembalse": 0.51,
     "desembalse_antes": 0.5,
-    "desembalse_fecha": "2026-11-28T19:15:00",
+    "desembalse_fecha": "2026-11-28T20:15:00",
     "desembalse_tend": "estable",
     "nombre": "Beleña",
     "rio": "Sorbe → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 21.0,
     "semana_pct": 39.62,
-    "tr_fecha": "2026-11-28T19:30:00",
-    "tr_hm3": 22.52,
-    "tr_pct": 42.33,
+    "tr_fecha": "2026-11-28T21:15:00",
+    "tr_hm3": 22.54,
+    "tr_pct": 42.37,
     "tramo": "henares",
     "url": "https://www.embalses.net/pantano-920-belena.html"
    },
    {
-    "desembalse": 3.75,
-    "desembalse_antes": 5.81,
-    "desembalse_fecha": "2026-11-28T19:45:00",
+    "desembalse": 3.73,
+    "desembalse_antes": 5.77,
+    "desembalse_fecha": "2026-11-28T20:45:00",
     "desembalse_tend": "baja",
     "nombre": "Pozo de los Ramos",
     "rio": "Sorbe → Henares",
@@ -168,30 +168,30 @@
    {
     "desembalse": 0.18,
     "desembalse_antes": 0.18,
-    "desembalse_fecha": "2026-11-28T19:15:00",
+    "desembalse_fecha": "2026-11-28T21:15:00",
     "desembalse_tend": "estable",
     "nombre": "Alcorlo",
     "rio": "Bornova → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 99.0,
     "semana_pct": 55.0,
-    "tr_fecha": "2026-11-28T19:30:00",
-    "tr_hm3": 98.91,
-    "tr_pct": 54.95,
+    "tr_fecha": "2026-11-28T21:15:00",
+    "tr_hm3": 98.92,
+    "tr_pct": 54.96,
     "tramo": "henares",
     "url": "https://www.embalses.net/pantano-887-alcorlo.html"
    },
    {
     "desembalse": 0.13,
     "desembalse_antes": 0.13,
-    "desembalse_fecha": "2026-11-28T19:30:00",
+    "desembalse_fecha": "2026-11-28T20:30:00",
     "desembalse_tend": "estable",
     "nombre": "Pálmaces",
     "rio": "Cañamares → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 19.0,
     "semana_pct": 61.29,
-    "tr_fecha": "2026-11-28T20:00:00",
+    "tr_fecha": "2026-11-28T21:00:00",
     "tr_hm3": 19.16,
     "tr_pct": 61.08,
     "tramo": "henares",
@@ -199,7 +199,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1795893664.3087497
+  "t": 1795897860.3751929
  },
  "embalses_flags": {},
  "heartbeat": "2026-11-11T12:01:41.087780+00:00",
@@ -311,8 +311,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: HTTPError: HTTP Error 429: Too Many Requests",
-  "fuente": "Open-Meteo (modelos, no oficial)"
+  "error": null,
+  "fuente": "AEMET (oficial)"
  },
  "rios": {
   "AR13": {
@@ -389,7 +389,7 @@
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -397,13 +397,13 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.272
+   "valor": 587.273
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -411,7 +411,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.25
+   "valor": 0.26
   },
   "R051": {
    "desc": "Jarama en Algete",
@@ -431,7 +431,7 @@
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.71,
