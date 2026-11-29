@@ -335,7 +335,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.495
+   "valor": 0.498
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -363,7 +363,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.577
+   "valor": 0.575
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -433,7 +433,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.67
+   "valor": 0.659
   }
  },
  "rios_fallos": 0,
