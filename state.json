@@ -31,30 +31,30 @@
    {
     "desembalse": 0.65,
     "desembalse_antes": 0.65,
-    "desembalse_fecha": "2026-11-29T02:30:00",
+    "desembalse_fecha": "2026-11-29T03:30:00",
     "desembalse_tend": "estable",
     "nombre": "Santillana",
     "rio": "Manzanares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 55.0,
     "semana_pct": 60.44,
-    "tr_fecha": "2026-11-29T02:30:00",
-    "tr_hm3": 56.07,
-    "tr_pct": 61.55,
+    "tr_fecha": "2026-11-29T03:30:00",
+    "tr_hm3": 56.03,
+    "tr_pct": 61.51,
     "tramo": "manzanares",
     "url": "https://www.embalses.net/pantano-1013-santillana.html"
    },
    {
     "desembalse": 0.96,
     "desembalse_antes": 0.98,
-    "desembalse_fecha": "2026-11-29T01:30:00",
+    "desembalse_fecha": "2026-11-29T03:30:00",
     "desembalse_tend": "estable",
     "nombre": "El Pardo",
     "rio": "Manzanares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 13.0,
     "semana_pct": 30.23,
-    "tr_fecha": "2026-11-29T02:30:00",
+    "tr_fecha": "2026-11-29T03:30:00",
     "tr_hm3": 13.65,
     "tr_pct": 31.75,
     "tramo": "manzanares",
@@ -63,16 +63,16 @@
    {
     "desembalse": 0.44,
     "desembalse_antes": 0.43,
-    "desembalse_fecha": "2026-11-29T01:45:00",
+    "desembalse_fecha": "2026-11-29T02:45:00",
     "desembalse_tend": "estable",
     "nombre": "El Vado",
     "rio": "Jarama",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 17.0,
     "semana_pct": 30.36,
-    "tr_fecha": "2026-11-29T02:00:00",
-    "tr_hm3": 18.8,
-    "tr_pct": 33.76,
+    "tr_fecha": "2026-11-29T03:30:00",
+    "tr_hm3": 18.81,
+    "tr_pct": 33.78,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1203-el-vado.html"
    },
@@ -109,7 +109,7 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 12.0,
     "semana_pct": 52.17,
-    "tr_fecha": "2026-11-29T02:15:00",
+    "tr_fecha": "2026-11-29T03:00:00",
     "tr_hm3": 12.54,
     "tr_pct": 56.01,
     "tramo": "jarama",
@@ -121,7 +121,7 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 271.0,
     "semana_pct": 63.62,
-    "tr_fecha": "2026-11-29T02:15:00",
+    "tr_fecha": "2026-11-29T03:15:00",
     "tr_hm3": 270.25,
     "tr_pct": 63.44,
     "tramo": "jarama",
@@ -133,7 +133,7 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 34.0,
     "semana_pct": 82.93,
-    "tr_fecha": "2026-11-29T02:30:00",
+    "tr_fecha": "2026-11-29T03:30:00",
     "tr_hm3": 34.92,
     "tr_pct": 84.47,
     "tramo": "jarama",
@@ -142,23 +142,23 @@
    {
     "desembalse": 0.5,
     "desembalse_antes": 0.5,
-    "desembalse_fecha": "2026-11-29T02:15:00",
+    "desembalse_fecha": "2026-11-29T03:15:00",
     "desembalse_tend": "estable",
     "nombre": "Beleña",
     "rio": "Sorbe → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 21.0,
     "semana_pct": 39.62,
-    "tr_fecha": "2026-11-29T02:15:00",
-    "tr_hm3": 22.58,
-    "tr_pct": 42.44,
+    "tr_fecha": "2026-11-29T03:15:00",
+    "tr_hm3": 22.59,
+    "tr_pct": 42.46,
     "tramo": "henares",
     "url": "https://www.embalses.net/pantano-920-belena.html"
    },
    {
-    "desembalse": 3.62,
-    "desembalse_antes": 5.57,
-    "desembalse_fecha": "2026-11-29T01:45:00",
+    "desembalse": 3.59,
+    "desembalse_antes": 5.54,
+    "desembalse_fecha": "2026-11-29T02:45:00",
     "desembalse_tend": "baja",
     "nombre": "Pozo de los Ramos",
     "rio": "Sorbe → Henares",
@@ -168,15 +168,15 @@
    {
     "desembalse": 0.18,
     "desembalse_antes": 0.18,
-    "desembalse_fecha": "2026-11-29T02:15:00",
+    "desembalse_fecha": "2026-11-29T03:15:00",
     "desembalse_tend": "estable",
     "nombre": "Alcorlo",
     "rio": "Bornova → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 99.0,
     "semana_pct": 55.0,
-    "tr_fecha": "2026-11-29T02:30:00",
-    "tr_hm3": 98.92,
+    "tr_fecha": "2026-11-29T03:30:00",
+    "tr_hm3": 98.93,
     "tr_pct": 54.96,
     "tramo": "henares",
     "url": "https://www.embalses.net/pantano-887-alcorlo.html"
@@ -184,14 +184,14 @@
    {
     "desembalse": 0.13,
     "desembalse_antes": 0.13,
-    "desembalse_fecha": "2026-11-29T02:30:00",
+    "desembalse_fecha": "2026-11-29T03:30:00",
     "desembalse_tend": "estable",
     "nombre": "Pálmaces",
     "rio": "Cañamares → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 19.0,
     "semana_pct": 61.29,
-    "tr_fecha": "2026-11-29T02:30:00",
+    "tr_fecha": "2026-11-29T03:30:00",
     "tr_hm3": 19.16,
     "tr_pct": 61.08,
     "tramo": "henares",
@@ -199,7 +199,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1795917049.6730802
+  "t": 1795920665.3460937
  },
  "embalses_flags": {},
  "heartbeat": "2026-11-11T12:01:41.087780+00:00",
@@ -321,8 +321,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: HTTPError: HTTP Error 429: Too Many Requests",
-  "fuente": "Open-Meteo (modelos, no oficial)"
+  "error": null,
+  "fuente": "AEMET (oficial)"
  },
  "rios": {
   "AR13": {
@@ -351,7 +351,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.496
+   "valor": 0.495
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -379,7 +379,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.584
+   "valor": 0.576
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -393,13 +393,13 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.555
+   "valor": 558.553
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -407,7 +407,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.27
+   "valor": 587.269
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -449,7 +449,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.654
+   "valor": 0.657
   }
  },
  "rios_fallos": 0,
@@ -458,7 +458,8 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 503: Service Unavailable",
   "SAIH Tajo": 0
  },
  "sismos": {},
