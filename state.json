@@ -321,8 +321,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": null,
-  "fuente": "AEMET (oficial)"
+  "error": "AEMET: HTTPError: HTTP Error 429: Too Many Requests",
+  "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
   "AR13": {
@@ -371,7 +371,7 @@
    "desc": "Manzanares en Rivas-Vaciamadrid",
    "nivel": 0,
    "nombre": "MANZANARES EN RIVAS - VACIAMADRID",
-   "tendencia": "Ascendente",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     1.92,
@@ -379,7 +379,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.588
+   "valor": 0.577
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -449,7 +449,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.625
+   "valor": 0.63
   }
  },
  "rios_fallos": 0,
