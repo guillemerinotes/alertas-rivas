@@ -343,7 +343,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -351,7 +351,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.499
+   "valor": 0.498
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -365,7 +365,7 @@
     1.75
    ],
    "unidad": "m",
-   "valor": 0.385
+   "valor": 0.383
   },
   "AR18": {
    "desc": "Manzanares en Rivas-Vaciamadrid",
@@ -379,7 +379,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.596
+   "valor": 0.59
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -393,13 +393,13 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.561
+   "valor": 558.557
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -407,7 +407,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.27
+   "valor": 587.272
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -441,7 +441,7 @@
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.71,
@@ -449,7 +449,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.631
+   "valor": 0.635
   }
  },
  "rios_fallos": 0,
