@@ -349,13 +349,13 @@
     1.75
    ],
    "unidad": "m",
-   "valor": 0.352
+   "valor": 0.353
   },
   "AR18": {
    "desc": "Manzanares en Rivas-Vaciamadrid",
    "nivel": 0,
    "nombre": "MANZANARES EN RIVAS - VACIAMADRID",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     1.92,
@@ -363,7 +363,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.58
+   "valor": 0.585
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -419,7 +419,7 @@
     2.15
    ],
    "unidad": "m",
-   "valor": 0.548
+   "valor": 0.547
   },
   "R061": {
    "desc": "Henares en Humanes",
@@ -433,7 +433,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.693
+   "valor": 0.672
   }
  },
  "rios_fallos": 0,
