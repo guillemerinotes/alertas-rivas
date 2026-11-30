@@ -335,7 +335,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.485
+   "valor": 0.483
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -363,7 +363,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.58
+   "valor": 0.583
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -377,7 +377,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.561
+   "valor": 558.557
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -391,7 +391,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.27
+   "valor": 587.272
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -433,7 +433,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.634
+   "valor": 0.624
   }
  },
  "rios_fallos": 0,
