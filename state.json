@@ -321,7 +321,7 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.463
+   "valor": 0.465
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
@@ -363,7 +363,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.588
+   "valor": 0.581
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -377,7 +377,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.538
+   "valor": 558.536
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -433,7 +433,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.666
+   "valor": 0.66
   }
  },
  "rios_fallos": 0,
