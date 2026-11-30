@@ -327,7 +327,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Ascendente",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -335,7 +335,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.487
+   "valor": 0.483
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -363,7 +363,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.56
+   "valor": 0.567
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -377,13 +377,13 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.564
+   "valor": 558.566
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -397,7 +397,7 @@
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -433,7 +433,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.685
+   "valor": 0.688
   }
  },
  "rios_fallos": 0,
