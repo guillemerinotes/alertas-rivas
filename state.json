@@ -305,8 +305,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": null,
-  "fuente": "AEMET (oficial)"
+  "error": "AEMET: HTTPError: HTTP Error 429: Too Many Requests",
+  "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
   "AR13": {
@@ -441,8 +441,7 @@
   "AEMET avisos": 0,
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
-  "IGN terremotos": 1,
-  "IGN terremotos · último error": "HTTPError: HTTP Error 502: Bad Gateway",
+  "IGN terremotos": 0,
   "Noticias": 0,
   "SAIH Tajo": 0
  },
