@@ -15,30 +15,30 @@
    {
     "desembalse": 0.65,
     "desembalse_antes": 0.65,
-    "desembalse_fecha": "2026-12-01T04:30:00",
+    "desembalse_fecha": "2026-12-01T05:30:00",
     "desembalse_tend": "estable",
     "nombre": "Santillana",
     "rio": "Manzanares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 55.0,
     "semana_pct": 60.44,
-    "tr_fecha": "2026-12-01T04:45:00",
-    "tr_hm3": 56.17,
-    "tr_pct": 61.66,
+    "tr_fecha": "2026-12-01T05:45:00",
+    "tr_hm3": 56.2,
+    "tr_pct": 61.7,
     "tramo": "manzanares",
     "url": "https://www.embalses.net/pantano-1013-santillana.html"
    },
    {
-    "desembalse": 0.77,
+    "desembalse": 0.78,
     "desembalse_antes": 0.98,
-    "desembalse_fecha": "2026-12-01T04:30:00",
+    "desembalse_fecha": "2026-12-01T05:30:00",
     "desembalse_tend": "estable",
     "nombre": "El Pardo",
     "rio": "Manzanares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 13.0,
     "semana_pct": 30.23,
-    "tr_fecha": "2026-12-01T05:00:00",
+    "tr_fecha": "2026-12-01T06:00:00",
     "tr_hm3": 13.67,
     "tr_pct": 31.8,
     "tramo": "manzanares",
@@ -47,14 +47,14 @@
    {
     "desembalse": 0.46,
     "desembalse_antes": 0.44,
-    "desembalse_fecha": "2026-12-01T04:45:00",
+    "desembalse_fecha": "2026-12-01T05:45:00",
     "desembalse_tend": "estable",
     "nombre": "El Vado",
     "rio": "Jarama",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 17.0,
     "semana_pct": 30.36,
-    "tr_fecha": "2026-12-01T05:00:00",
+    "tr_fecha": "2026-12-01T06:00:00",
     "tr_hm3": 19.05,
     "tr_pct": 34.21,
     "tramo": "jarama",
@@ -93,9 +93,9 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 12.0,
     "semana_pct": 52.17,
-    "tr_fecha": "2026-12-01T05:00:00",
-    "tr_hm3": 13.15,
-    "tr_pct": 58.73,
+    "tr_fecha": "2026-12-01T06:00:00",
+    "tr_hm3": 13.21,
+    "tr_pct": 59.0,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1219-el-villar.html"
    },
@@ -105,8 +105,8 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 271.0,
     "semana_pct": 63.62,
-    "tr_fecha": "2026-12-01T04:45:00",
-    "tr_hm3": 269.84,
+    "tr_fecha": "2026-12-01T06:15:00",
+    "tr_hm3": 269.82,
     "tr_pct": 63.34,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-908-el-atazar.html"
@@ -117,32 +117,32 @@
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 34.0,
     "semana_pct": 82.93,
-    "tr_fecha": "2026-12-01T05:00:00",
-    "tr_hm3": 35.0,
-    "tr_pct": 84.66,
+    "tr_fecha": "2026-12-01T06:00:00",
+    "tr_hm3": 35.03,
+    "tr_pct": 84.74,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1046-pedrezuela.html"
    },
    {
-    "desembalse": 0.52,
+    "desembalse": 0.51,
     "desembalse_antes": 0.5,
-    "desembalse_fecha": "2026-12-01T04:15:00",
+    "desembalse_fecha": "2026-12-01T05:15:00",
     "desembalse_tend": "estable",
     "nombre": "Beleña",
     "rio": "Sorbe → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 21.0,
     "semana_pct": 39.62,
-    "tr_fecha": "2026-12-01T04:45:00",
-    "tr_hm3": 22.93,
-    "tr_pct": 43.1,
+    "tr_fecha": "2026-12-01T06:15:00",
+    "tr_hm3": 22.94,
+    "tr_pct": 43.12,
     "tramo": "henares",
     "url": "https://www.embalses.net/pantano-920-belena.html"
    },
    {
     "desembalse": 2.79,
-    "desembalse_antes": 4.0,
-    "desembalse_fecha": "2026-12-01T04:45:00",
+    "desembalse_antes": 3.99,
+    "desembalse_fecha": "2026-12-01T05:45:00",
     "desembalse_tend": "baja",
     "nombre": "Pozo de los Ramos",
     "rio": "Sorbe → Henares",
@@ -152,14 +152,14 @@
    {
     "desembalse": 0.18,
     "desembalse_antes": 0.18,
-    "desembalse_fecha": "2026-12-01T04:15:00",
+    "desembalse_fecha": "2026-12-01T06:15:00",
     "desembalse_tend": "estable",
     "nombre": "Alcorlo",
     "rio": "Bornova → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 99.0,
     "semana_pct": 55.0,
-    "tr_fecha": "2026-12-01T04:30:00",
+    "tr_fecha": "2026-12-01T06:15:00",
     "tr_hm3": 98.95,
     "tr_pct": 54.98,
     "tramo": "henares",
@@ -168,14 +168,14 @@
    {
     "desembalse": 0.13,
     "desembalse_antes": 0.13,
-    "desembalse_fecha": "2026-12-01T04:30:00",
+    "desembalse_fecha": "2026-12-01T05:30:00",
     "desembalse_tend": "estable",
     "nombre": "Pálmaces",
     "rio": "Cañamares → Henares",
     "semana_fecha": "2026-11-23T00:00:00",
     "semana_hm3": 19.0,
     "semana_pct": 61.29,
-    "tr_fecha": "2026-12-01T05:00:00",
+    "tr_fecha": "2026-12-01T06:00:00",
     "tr_hm3": 19.18,
     "tr_pct": 61.14,
     "tramo": "henares",
@@ -183,7 +183,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1796098851.363
+  "t": 1796103062.6034443
  },
  "embalses_flags": {},
  "heartbeat": "2026-11-11T12:01:41.087780+00:00",
@@ -323,8 +323,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": null,
-  "fuente": "AEMET (oficial)"
+  "error": "AEMET: HTTPError: HTTP Error 429: Too Many Requests",
+  "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
   "AR13": {
@@ -339,13 +339,13 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.454
+   "valor": 0.452
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -359,7 +359,7 @@
    "desc": "Jarama en Mejorada–San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN MEJORADA - S.FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     1.27,
@@ -367,7 +367,7 @@
     1.75
    ],
    "unidad": "m",
-   "valor": 0.352
+   "valor": 0.351
   },
   "AR18": {
    "desc": "Manzanares en Rivas-Vaciamadrid",
@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.542
+   "valor": 0.535
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -395,7 +395,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.519
+   "valor": 558.514
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -409,7 +409,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.26
+   "valor": 587.258
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.635
+   "valor": 0.637
   }
  },
  "rios_fallos": 0,
