@@ -287,29 +287,29 @@
  ],
  "incendios": {
   "archivos": [
-   "down_20261201_peligro_c_D00.qml",
-   "down_20261201_peligro_c_D00.sld",
-   "down_20261201_peligro_c_D00.tif",
-   "down_20261201_peligro_c_D01.qml",
-   "down_20261201_peligro_c_D01.sld",
-   "down_20261201_peligro_c_D01.tif",
-   "down_20261201_peligro_c_D02.qml",
-   "down_20261201_peligro_c_D02.sld",
-   "down_20261201_peligro_c_D02.tif",
-   "down_20261201_peligro_c_D03.qml",
-   "down_20261201_peligro_c_D03.sld",
-   "down_20261201_peligro_c_D03.tif"
+   "down_20261130_peligro_c_D00.qml",
+   "down_20261130_peligro_c_D00.sld",
+   "down_20261130_peligro_c_D00.tif",
+   "down_20261130_peligro_c_D01.qml",
+   "down_20261130_peligro_c_D01.sld",
+   "down_20261130_peligro_c_D01.tif",
+   "down_20261130_peligro_c_D02.qml",
+   "down_20261130_peligro_c_D02.sld",
+   "down_20261130_peligro_c_D02.tif",
+   "down_20261130_peligro_c_D03.qml",
+   "down_20261130_peligro_c_D03.sld",
+   "down_20261130_peligro_c_D03.tif"
   ],
   "clase": 1,
   "dias": {
+   "2026-11-30": "bajo",
    "2026-12-01": "bajo",
    "2026-12-02": "bajo",
    "2026-12-03": "bajo",
    "2026-12-04": "bajo",
    "2026-12-05": "bajo",
    "2026-12-06": "bajo",
-   "2026-12-07": "bajo",
-   "2026-12-08": "bajo"
+   "2026-12-07": "bajo"
   },
   "fecha": "2026-12-01",
   "hoy": "bajo",
@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.551
+   "valor": 0.546
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -395,13 +395,13 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.551
+   "valor": 558.549
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -409,13 +409,13 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.237
+   "valor": 587.235
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Ascendente",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -423,7 +423,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.26
+   "valor": 0.25
   },
   "R051": {
    "desc": "Jarama en Algete",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.656
+   "valor": 0.657
   }
  },
  "rios_fallos": 0,
