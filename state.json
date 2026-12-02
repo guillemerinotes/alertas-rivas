@@ -287,29 +287,29 @@
  ],
  "incendios": {
   "archivos": [
-   "down_20261201_peligro_c_D00.qml",
-   "down_20261201_peligro_c_D00.sld",
-   "down_20261201_peligro_c_D00.tif",
-   "down_20261201_peligro_c_D01.qml",
-   "down_20261201_peligro_c_D01.sld",
-   "down_20261201_peligro_c_D01.tif",
-   "down_20261201_peligro_c_D02.qml",
-   "down_20261201_peligro_c_D02.sld",
-   "down_20261201_peligro_c_D02.tif",
-   "down_20261201_peligro_c_D03.qml",
-   "down_20261201_peligro_c_D03.sld",
-   "down_20261201_peligro_c_D03.tif"
+   "down_20261202_peligro_c_D00.qml",
+   "down_20261202_peligro_c_D00.sld",
+   "down_20261202_peligro_c_D00.tif",
+   "down_20261202_peligro_c_D01.qml",
+   "down_20261202_peligro_c_D01.sld",
+   "down_20261202_peligro_c_D01.tif",
+   "down_20261202_peligro_c_D02.qml",
+   "down_20261202_peligro_c_D02.sld",
+   "down_20261202_peligro_c_D02.tif",
+   "down_20261202_peligro_c_D03.qml",
+   "down_20261202_peligro_c_D03.sld",
+   "down_20261202_peligro_c_D03.tif"
   ],
   "clase": 1,
   "dias": {
-   "2026-12-01": "bajo",
    "2026-12-02": "bajo",
    "2026-12-03": "bajo",
    "2026-12-04": "bajo",
    "2026-12-05": "bajo",
    "2026-12-06": "bajo",
    "2026-12-07": "bajo",
-   "2026-12-08": "bajo"
+   "2026-12-08": "bajo",
+   "2026-12-09": "bajo"
   },
   "fecha": "2026-12-02",
   "hoy": "bajo",
@@ -323,8 +323,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": null,
-  "fuente": "AEMET (oficial)"
+  "error": "AEMET: HTTPError: HTTP Error 429: Too Many Requests",
+  "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
   "AR13": {
@@ -345,7 +345,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -353,7 +353,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.461
+   "valor": 0.459
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -381,13 +381,13 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.545
+   "valor": 0.541
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -395,7 +395,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.551
+   "valor": 558.553
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -409,13 +409,13 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.263
+   "valor": 587.264
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -423,7 +423,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.25
+   "valor": 0.26
   },
   "R051": {
    "desc": "Jarama en Algete",
@@ -443,7 +443,7 @@
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.71,
