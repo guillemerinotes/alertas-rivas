@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.534
+   "valor": 0.542
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.625
+   "valor": 0.616
   }
  },
  "rios_fallos": 0,
