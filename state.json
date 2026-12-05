@@ -353,7 +353,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.44
+   "valor": 0.441
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -395,7 +395,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.487
+   "valor": 558.489
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -409,7 +409,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.261
+   "valor": 587.263
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -429,7 +429,7 @@
    "desc": "Jarama en Algete",
    "nivel": 0,
    "nombre": "JARAMA EN ALGETE",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.45,
@@ -437,7 +437,7 @@
     2.15
    ],
    "unidad": "m",
-   "valor": 0.531
+   "valor": 0.532
   },
   "R061": {
    "desc": "Henares en Humanes",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.638
+   "valor": 0.627
   }
  },
  "rios_fallos": 0,
@@ -460,7 +460,8 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 503: Service Unavailable",
   "SAIH Tajo": 0
  },
  "sismos": {},
