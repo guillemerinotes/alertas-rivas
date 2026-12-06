@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.491
+   "valor": 0.488
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -395,7 +395,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.502
+   "valor": 558.499
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -409,7 +409,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.264
+   "valor": 587.263
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.65
+   "valor": 0.656
   }
  },
  "rios_fallos": 0,
@@ -460,8 +460,7 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 1,
-  "Noticias · último error": "HTTPError: HTTP Error 503: Service Unavailable",
+  "Noticias": 0,
   "SAIH Tajo": 0
  },
  "sismos": {},
