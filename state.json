@@ -287,29 +287,29 @@
  ],
  "incendios": {
   "archivos": [
-   "down_20261205_peligro_c_D00.qml",
-   "down_20261205_peligro_c_D00.sld",
-   "down_20261205_peligro_c_D00.tif",
-   "down_20261205_peligro_c_D01.qml",
-   "down_20261205_peligro_c_D01.sld",
-   "down_20261205_peligro_c_D01.tif",
-   "down_20261205_peligro_c_D02.qml",
-   "down_20261205_peligro_c_D02.sld",
-   "down_20261205_peligro_c_D02.tif",
-   "down_20261205_peligro_c_D03.qml",
-   "down_20261205_peligro_c_D03.sld",
-   "down_20261205_peligro_c_D03.tif"
+   "down_20261206_peligro_c_D00.qml",
+   "down_20261206_peligro_c_D00.sld",
+   "down_20261206_peligro_c_D00.tif",
+   "down_20261206_peligro_c_D01.qml",
+   "down_20261206_peligro_c_D01.sld",
+   "down_20261206_peligro_c_D01.tif",
+   "down_20261206_peligro_c_D02.qml",
+   "down_20261206_peligro_c_D02.sld",
+   "down_20261206_peligro_c_D02.tif",
+   "down_20261206_peligro_c_D03.qml",
+   "down_20261206_peligro_c_D03.sld",
+   "down_20261206_peligro_c_D03.tif"
   ],
   "clase": 1,
   "dias": {
-   "2026-12-05": "bajo",
    "2026-12-06": "bajo",
    "2026-12-07": "bajo",
    "2026-12-08": "bajo",
    "2026-12-09": "bajo",
    "2026-12-10": "bajo",
    "2026-12-11": "bajo",
-   "2026-12-12": "bajo"
+   "2026-12-12": "bajo",
+   "2026-12-13": "bajo"
   },
   "fecha": "2026-12-06",
   "hoy": "bajo",
@@ -339,13 +339,13 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.458
+   "valor": 0.46
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -353,7 +353,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.437
+   "valor": 0.435
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -373,7 +373,7 @@
    "desc": "Manzanares en Rivas-Vaciamadrid",
    "nivel": 0,
    "nombre": "MANZANARES EN RIVAS - VACIAMADRID",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     1.92,
@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.503
+   "valor": 0.509
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -395,7 +395,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.529
+   "valor": 558.523
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -409,7 +409,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.261
+   "valor": 587.26
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -443,7 +443,7 @@
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Ascendente",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     1.71,
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.682
+   "valor": 0.677
   }
  },
  "rios_fallos": 0,
