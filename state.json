@@ -338,7 +338,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -346,7 +346,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.433
+   "valor": 0.432
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -360,13 +360,13 @@
     1.75
    ],
    "unidad": "m",
-   "valor": 0.323
+   "valor": 0.322
   },
   "AR18": {
    "desc": "Manzanares en Rivas-Vaciamadrid",
    "nivel": 0,
    "nombre": "MANZANARES EN RIVAS - VACIAMADRID",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     1.92,
@@ -374,7 +374,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.5
+   "valor": 0.503
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -444,7 +444,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.641
+   "valor": 0.652
   }
  },
  "rios_fallos": 0,
