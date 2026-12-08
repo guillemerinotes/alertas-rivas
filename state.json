@@ -287,29 +287,29 @@
  ],
  "incendios": {
   "archivos": [
-   "down_20261208_peligro_c_D00.qml",
-   "down_20261208_peligro_c_D00.sld",
-   "down_20261208_peligro_c_D00.tif",
-   "down_20261208_peligro_c_D01.qml",
-   "down_20261208_peligro_c_D01.sld",
-   "down_20261208_peligro_c_D01.tif",
-   "down_20261208_peligro_c_D02.qml",
-   "down_20261208_peligro_c_D02.sld",
-   "down_20261208_peligro_c_D02.tif",
-   "down_20261208_peligro_c_D03.qml",
-   "down_20261208_peligro_c_D03.sld",
-   "down_20261208_peligro_c_D03.tif"
+   "down_20261207_peligro_c_D00.qml",
+   "down_20261207_peligro_c_D00.sld",
+   "down_20261207_peligro_c_D00.tif",
+   "down_20261207_peligro_c_D01.qml",
+   "down_20261207_peligro_c_D01.sld",
+   "down_20261207_peligro_c_D01.tif",
+   "down_20261207_peligro_c_D02.qml",
+   "down_20261207_peligro_c_D02.sld",
+   "down_20261207_peligro_c_D02.tif",
+   "down_20261207_peligro_c_D03.qml",
+   "down_20261207_peligro_c_D03.sld",
+   "down_20261207_peligro_c_D03.tif"
   ],
   "clase": 1,
   "dias": {
+   "2026-12-07": "bajo",
    "2026-12-08": "bajo",
    "2026-12-09": "bajo",
    "2026-12-10": "bajo",
    "2026-12-11": "bajo",
    "2026-12-12": "bajo",
    "2026-12-13": "bajo",
-   "2026-12-14": "bajo",
-   "2026-12-15": "bajo"
+   "2026-12-14": "bajo"
   },
   "fecha": "2026-12-08",
   "hoy": "bajo",
@@ -323,8 +323,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": null,
-  "fuente": "AEMET (oficial)"
+  "error": "AEMET: HTTPError: HTTP Error 429: Too Many Requests",
+  "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
   "AR13": {
@@ -460,8 +460,10 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
-  "SAIH Tajo": 0
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "SAIH Tajo": 1,
+  "SAIH Tajo · último error": "TimeoutError: The read operation timed out"
  },
  "sismos": {},
  "version": 2
