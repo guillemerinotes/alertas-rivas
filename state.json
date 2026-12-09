@@ -323,7 +323,7 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "error": "AEMET: HTTPError: HTTP Error 404: Not Found",
   "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
