@@ -321,7 +321,7 @@
   "recientes": [],
   "vistas": {}
  },
- "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
+ "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 35 h",
  "prevision_meta": {
   "error": null,
   "fuente": "AEMET (oficial)"
@@ -345,7 +345,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -353,7 +353,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.416
+   "valor": 0.417
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -381,13 +381,13 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.509
+   "valor": 0.503
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Ascendente",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -395,13 +395,13 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.476
+   "valor": 558.472
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -409,7 +409,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.267
+   "valor": 587.272
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.631
+   "valor": 0.636
   }
  },
  "rios_fallos": 0,
