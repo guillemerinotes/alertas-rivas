@@ -323,8 +323,8 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: HTTPError: HTTP Error 404: Not Found",
-  "fuente": "Open-Meteo (modelos, no oficial)"
+  "error": null,
+  "fuente": "AEMET (oficial)"
  },
  "rios": {
   "AR13": {
@@ -461,7 +461,8 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 0
+  "SAIH Tajo": 1,
+  "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
  "version": 2
