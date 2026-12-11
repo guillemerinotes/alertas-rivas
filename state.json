@@ -339,13 +339,13 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.465
+   "valor": 0.466
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -353,7 +353,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.414
+   "valor": 0.412
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.434
+   "valor": 0.437
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.623
+   "valor": 0.629
   }
  },
  "rios_fallos": 0,
