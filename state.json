@@ -359,7 +359,7 @@
    "desc": "Jarama en Mejorada–San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN MEJORADA - S.FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     1.27,
@@ -367,7 +367,7 @@
     1.75
    ],
    "unidad": "m",
-   "valor": 0.317
+   "valor": 0.315
   },
   "AR18": {
    "desc": "Manzanares en Rivas-Vaciamadrid",
@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.533
+   "valor": 0.538
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.66
+   "valor": 0.656
   }
  },
  "rios_fallos": 0,
