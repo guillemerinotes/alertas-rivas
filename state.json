@@ -373,7 +373,7 @@
    "desc": "Manzanares en Rivas-Vaciamadrid",
    "nivel": 0,
    "nombre": "MANZANARES EN RIVAS - VACIAMADRID",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     1.92,
@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.321
+   "valor": 0.342
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -395,7 +395,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.495
+   "valor": 558.502
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -409,7 +409,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.272
+   "valor": 587.27
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -451,7 +451,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.612
+   "valor": 0.621
   }
  },
  "rios_fallos": 0,
