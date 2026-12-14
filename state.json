@@ -381,7 +381,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.539
+   "valor": 0.55
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -443,7 +443,7 @@
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.71,
