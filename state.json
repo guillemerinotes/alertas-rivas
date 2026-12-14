@@ -330,29 +330,29 @@
  ],
  "incendios": {
   "archivos": [
-   "down_20261213_peligro_c_D00.qml",
-   "down_20261213_peligro_c_D00.sld",
-   "down_20261213_peligro_c_D00.tif",
-   "down_20261213_peligro_c_D01.qml",
-   "down_20261213_peligro_c_D01.sld",
-   "down_20261213_peligro_c_D01.tif",
-   "down_20261213_peligro_c_D02.qml",
-   "down_20261213_peligro_c_D02.sld",
-   "down_20261213_peligro_c_D02.tif",
-   "down_20261213_peligro_c_D03.qml",
-   "down_20261213_peligro_c_D03.sld",
-   "down_20261213_peligro_c_D03.tif"
+   "down_20261214_peligro_c_D00.qml",
+   "down_20261214_peligro_c_D00.sld",
+   "down_20261214_peligro_c_D00.tif",
+   "down_20261214_peligro_c_D01.qml",
+   "down_20261214_peligro_c_D01.sld",
+   "down_20261214_peligro_c_D01.tif",
+   "down_20261214_peligro_c_D02.qml",
+   "down_20261214_peligro_c_D02.sld",
+   "down_20261214_peligro_c_D02.tif",
+   "down_20261214_peligro_c_D03.qml",
+   "down_20261214_peligro_c_D03.sld",
+   "down_20261214_peligro_c_D03.tif"
   ],
   "clase": 1,
   "dias": {
-   "2026-12-13": "bajo",
    "2026-12-14": "bajo",
    "2026-12-15": "bajo",
    "2026-12-16": "bajo",
    "2026-12-17": "bajo",
    "2026-12-18": "bajo",
    "2026-12-19": "bajo",
-   "2026-12-20": "bajo"
+   "2026-12-20": "bajo",
+   "2026-12-21": "bajo"
   },
   "fecha": "2026-12-14",
   "hoy": "bajo",
@@ -388,7 +388,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -396,7 +396,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.417
+   "valor": 0.416
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -416,7 +416,7 @@
    "desc": "Manzanares en Rivas-Vaciamadrid",
    "nivel": 0,
    "nombre": "MANZANARES EN RIVAS - VACIAMADRID",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     1.92,
@@ -424,7 +424,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.516
+   "valor": 0.521
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -452,7 +452,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.277
+   "valor": 587.275
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -494,7 +494,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.659
+   "valor": 0.651
   }
  },
  "rios_fallos": 0,
