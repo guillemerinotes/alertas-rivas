@@ -382,7 +382,7 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.452
+   "valor": 0.454
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
@@ -402,7 +402,7 @@
    "desc": "Jarama en Mejorada–San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN MEJORADA - S.FERNANDO",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "rivas",
    "umbrales": [
     1.27,
@@ -438,7 +438,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.48
+   "valor": 558.476
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -494,7 +494,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.657
+   "valor": 0.653
   }
  },
  "rios_fallos": 0,
