@@ -382,7 +382,7 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.46
+   "valor": 0.457
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
@@ -424,13 +424,13 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.396
+   "valor": 0.434
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -438,7 +438,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.508
+   "valor": 558.514
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -494,7 +494,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.666
+   "valor": 0.667
   }
  },
  "rios_fallos": 0,
@@ -503,8 +503,7 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 2,
-  "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "Noticias": 0,
   "SAIH Tajo": 0
  },
  "sismos": {},
