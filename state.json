@@ -374,7 +374,7 @@
    "desc": "Henares en Espinillo (Alcalá)",
    "nivel": 0,
    "nombre": "HENARES EN ESPINILLO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.3,
@@ -382,13 +382,13 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.46
+   "valor": 0.462
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -396,7 +396,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.412
+   "valor": 0.414
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -430,7 +430,7 @@
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -438,7 +438,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.514
+   "valor": 558.512
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -472,7 +472,7 @@
    "desc": "Jarama en Algete",
    "nivel": 0,
    "nombre": "JARAMA EN ALGETE",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     1.45,
@@ -480,7 +480,7 @@
     2.15
    ],
    "unidad": "m",
-   "valor": 0.525
+   "valor": 0.524
   },
   "R061": {
    "desc": "Henares en Humanes",
@@ -494,7 +494,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.65
+   "valor": 0.655
   }
  },
  "rios_fallos": 0,
