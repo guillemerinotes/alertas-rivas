@@ -424,7 +424,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.554
+   "valor": 0.555
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -438,7 +438,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.525
+   "valor": 558.527
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -472,7 +472,7 @@
    "desc": "Jarama en Algete",
    "nivel": 0,
    "nombre": "JARAMA EN ALGETE",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.45,
@@ -480,13 +480,13 @@
     2.15
    ],
    "unidad": "m",
-   "valor": 0.523
+   "valor": 0.524
   },
   "R061": {
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.71,
@@ -494,7 +494,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.637
+   "valor": 0.638
   }
  },
  "rios_fallos": 0,
@@ -503,7 +503,8 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
   "SAIH Tajo": 0
  },
  "sismos": {},
