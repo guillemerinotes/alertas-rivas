@@ -382,7 +382,7 @@
   "recientes": [],
   "vistas": {}
  },
- "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
+ "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 35 h",
  "prevision_meta": {
   "error": null,
   "fuente": "AEMET (oficial)"
@@ -442,13 +442,13 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.521
+   "valor": 0.524
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -470,7 +470,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.281
+   "valor": 587.28
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -490,7 +490,7 @@
    "desc": "Jarama en Algete",
    "nivel": 0,
    "nombre": "JARAMA EN ALGETE",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     1.45,
@@ -498,7 +498,7 @@
     2.15
    ],
    "unidad": "m",
-   "valor": 0.525
+   "valor": 0.524
   },
   "R061": {
    "desc": "Henares en Humanes",
@@ -512,7 +512,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.615
+   "valor": 0.611
   }
  },
  "rios_fallos": 0,
@@ -521,7 +521,7 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 1,
+  "Noticias": 2,
   "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
   "SAIH Tajo": 0
  },
