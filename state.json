@@ -388,7 +388,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -396,7 +396,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.408
+   "valor": 0.406
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -410,7 +410,7 @@
     1.75
    ],
    "unidad": "m",
-   "valor": 0.287
+   "valor": 0.289
   },
   "AR18": {
    "desc": "Manzanares en Rivas-Vaciamadrid",
@@ -424,13 +424,13 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.539
+   "valor": 0.547
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -438,7 +438,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.517
+   "valor": 558.523
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -452,7 +452,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.28
+   "valor": 587.283
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -486,7 +486,7 @@
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.71,
@@ -503,7 +503,8 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
   "SAIH Tajo": 0
  },
  "sismos": {},
