@@ -348,29 +348,29 @@
  ],
  "incendios": {
   "archivos": [
-   "down_20261216_peligro_c_D00.qml",
-   "down_20261216_peligro_c_D00.sld",
-   "down_20261216_peligro_c_D00.tif",
-   "down_20261216_peligro_c_D01.qml",
-   "down_20261216_peligro_c_D01.sld",
-   "down_20261216_peligro_c_D01.tif",
-   "down_20261216_peligro_c_D02.qml",
-   "down_20261216_peligro_c_D02.sld",
-   "down_20261216_peligro_c_D02.tif",
-   "down_20261216_peligro_c_D03.qml",
-   "down_20261216_peligro_c_D03.sld",
-   "down_20261216_peligro_c_D03.tif"
+   "down_20261215_peligro_c_D00.qml",
+   "down_20261215_peligro_c_D00.sld",
+   "down_20261215_peligro_c_D00.tif",
+   "down_20261215_peligro_c_D01.qml",
+   "down_20261215_peligro_c_D01.sld",
+   "down_20261215_peligro_c_D01.tif",
+   "down_20261215_peligro_c_D02.qml",
+   "down_20261215_peligro_c_D02.sld",
+   "down_20261215_peligro_c_D02.tif",
+   "down_20261215_peligro_c_D03.qml",
+   "down_20261215_peligro_c_D03.sld",
+   "down_20261215_peligro_c_D03.tif"
   ],
   "clase": 1,
   "dias": {
+   "2026-12-15": "bajo",
    "2026-12-16": "bajo",
    "2026-12-17": "bajo",
    "2026-12-18": "bajo",
    "2026-12-19": "bajo",
    "2026-12-20": "bajo",
    "2026-12-21": "bajo",
-   "2026-12-22": "bajo",
-   "2026-12-23": "bajo"
+   "2026-12-22": "bajo"
   },
   "fecha": "2026-12-16",
   "hoy": "bajo",
