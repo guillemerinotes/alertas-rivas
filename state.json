@@ -370,6 +370,16 @@
    "tipo": "aemet",
    "titulo": "RIV-Alert AMARILLO · Rachas máximas · PASADO MAÑANA",
    "ts": "2026-12-17T10:40:49.664542+00:00"
+  },
+  {
+   "nivel": "info",
+   "para": [
+    "jefes"
+   ],
+   "texto": "• Manzanares en Rivas\n  Fuente: El Diario de Madrid (www.eldiariodemadrid.es)\n\nNoticias de medios de comunicación (vía Google News), NO son avisos oficiales. Contrástalo con AEMET, SAIH, 112 o el Ayuntamiento.",
+   "tipo": "noticias",
+   "titulo": "RIV-Alert · NOTICIA (no oficial) · El Diario de Madrid: Manzanares en Rivas",
+   "ts": "2026-12-17T13:01:16.333802+00:00"
   }
  ],
  "incendios": {
@@ -405,8 +415,19 @@
   "nivel_manana": 0
  },
  "noticias": {
-  "recientes": [],
-  "vistas": {}
+  "recientes": [
+   {
+    "fecha": "2026-12-17T11:54:54+00:00",
+    "id": "CBMiaEFVX3lxTE1jd0pEekhPUFR3SG9OaERzOGJfZmV0Z1lESTZ1cVRqSllnT2V5TlhHcHhBZ09Wc0lPYzNkNGVqWk5MX2haSUthYlUtUlpubzlldDEwUVFRd1RiM2dNTHZjNzVsRDlrYWRp",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jd0pEekhPUFR3SG9OaERzOGJfZmV0Z1lESTZ1cVRqSllnT2V5TlhHcHhBZ09Wc0lPYzNkNGVqWk5MX2haSUthYlUtUlpubzlldDEwUVFRd1RiM2dNTHZjNzVsRDlrYWRp?oc=5",
+    "medio": "El Diario de Madrid",
+    "titulo": "Manzanares en Rivas",
+    "web": "https://www.eldiariodemadrid.es"
+   }
+  ],
+  "vistas": {
+   "CBMiaEFVX3lxTE1jd0pEekhPUFR3SG9OaERzOGJfZmV0Z1lESTZ1cVRqSllnT2V5TlhHcHhBZ09Wc0lPYzNkNGVqWk5MX2haSUthYlUtUlpubzlldDEwUVFRd1RiM2dNTHZjNzVsRDlrYWRp": "2026-12-17T11:54:54+00:00"
+  }
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
@@ -440,13 +461,13 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.414
+   "valor": 0.416
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN MEJORADA - S.FERNANDO",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "rivas",
    "umbrales": [
     1.27,
@@ -468,13 +489,13 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.632
+   "valor": 0.64
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -496,13 +517,13 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.318
+   "valor": 587.321
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -538,7 +559,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.643
+   "valor": 0.641
   }
  },
  "rios_fallos": 0,
