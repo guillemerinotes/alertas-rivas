@@ -172,13 +172,19 @@ export default async function handler(req, res) {
     if (body.accion === "ver_comunicado") {
       return res.status(200).json({ ok: true, comunicado: { ts: c.ts, texto: c.texto, nivel: c.nivel, destino: c.destino, firma: c.firma } });
     }
+    // Límites contra abusos: solo durante 7 días y como mucho 150 personas por comunicado
+    if (Date.now() - new Date(c.ts).getTime() > 7 * 864e5) return res.status(410).json({ error: "Este comunicado ya está cerrado (más de 7 días)" });
     const nombre = String(body.nombre || "").trim().replace(/\s+/g, " ").slice(0, 50);
+    if (!/^[\p{L}][\p{L} .'-]{1,49}$/u.test(nombre)) return res.status(400).json({ error: "Escribe tu nombre (solo letras)" });
+    const ruta = `respuestas/${body.id}/${slug(nombre) || "anonimo"}.json`;
+    const yaHay = await listar(`respuestas/${body.id}/`);
+    if (yaHay.length >= 150 && !yaHay.some((b) => b.pathname === ruta)) return res.status(429).json({ error: "Este comunicado ya tiene demasiadas respuestas" });
     const estado = String(body.estado || "");
     if (nombre.length < 2) return res.status(400).json({ error: "Escribe tu nombre" });
     if (!ESTADOS[estado]) return res.status(400).json({ error: "Respuesta no válida" });
     const min = estado === "minutos" ? Math.max(1, Math.min(600, parseInt(body.min, 10) || 0)) : null;
     if (estado === "minutos" && !min) return res.status(400).json({ error: "Indica en cuántos minutos" });
-    await guardar(`respuestas/${body.id}/${slug(nombre) || "anonimo"}.json`, { nombre, estado, min, ts: new Date().toISOString() });
+    await guardar(ruta, { nombre, estado, min, ts: new Date().toISOString() });
     return res.status(200).json({ ok: true, mensaje: "Respuesta enviada. Gracias." });
   }
 
