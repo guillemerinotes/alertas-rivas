@@ -79,6 +79,25 @@ async function gh(path, opts = {}) {
   return r.status === 204 ? null : r.json();
 }
 
+// Estado del token de GitHub: GitHub indica su caducidad en la cabecera
+// "github-authentication-token-expiration" de cada respuesta (tokens con fecha de caducidad).
+async function estadoToken() {
+  if (!process.env.GITHUB_TOKEN) return { ok: false, motivo: "No hay token de GitHub configurado en Vercel" };
+  try {
+    const r = await fetch(`${GH}/repos/${REPO}`, {
+      headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json",
+                 "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "riv-alert-app" },
+    });
+    if (r.status === 401) return { ok: false, motivo: "El token de GitHub ha caducado o no es válido" };
+    const cab = r.headers.get("github-authentication-token-expiration");
+    const fecha = cab ? new Date(cab.replace(" ", "T").replace(" ", "")) : null;
+    const dias = fecha && !isNaN(fecha) ? Math.floor((fecha - Date.now()) / 864e5) : null;
+    return { ok: r.ok, caduca: fecha && !isNaN(fecha) ? fecha.toISOString() : null, dias };
+  } catch (e) {
+    return { ok: null, motivo: "No se pudo comprobar el token" };
+  }
+}
+
 async function leerGrupo() {
   const f = await gh(`/repos/${REPO}/contents/grupo.json?ref=main`);
   return { cfg: JSON.parse(Buffer.from(f.content, "base64").toString("utf8")), sha: f.sha };
@@ -170,8 +189,11 @@ export default async function handler(req, res) {
   try {
     switch (body.accion) {
       case "login": {
-        const { cfg } = await leerGrupo();
-        return res.status(200).json({ ok: true, grupos: normalizar(cfg) });
+        const token = await estadoToken();
+        let cfg = {};
+        try { cfg = (await leerGrupo()).cfg; }
+        catch (e) { const r = await fetch(`https://raw.githubusercontent.com/${REPO}/main/grupo.json?t=${Date.now()}`); cfg = await r.json(); }
+        return res.status(200).json({ ok: true, grupos: normalizar(cfg), token });
       }
 
       case "actualizar": {

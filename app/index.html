@@ -425,6 +425,7 @@
     </div>
 
     <div id="panelCoord" class="oculto">
+      <div class="err-txt oculto" id="avisoToken"></div>
       <div class="card"><h2><i>🔄</i>Pedir actualización</h2>
         <div class="pad">
           <p class="peq">Lanza una comprobación nueva de todas las fuentes y manda un resumen de la situación al grupo (si está activado en la configuración) y a ti.</p>
@@ -495,6 +496,7 @@
           <p class="peq">Pasa a cada uno solo el canal de su grupo. Los jefes pueden suscribirse también al de voluntarios si quieren ver lo mismo que ellos.</p>
         </div>
       </div>
+      <p class="peq" id="tokenInfo" style="text-align:center"></p>
       <button class="btn gris" id="salir">Salir</button>
     </div>
   </section>
@@ -764,7 +766,17 @@ function pintarGrupo(){
   document.querySelectorAll('[data-n]').forEach(c => c.checked = (g.niveles || []).includes(c.dataset.n));
   document.querySelectorAll('[data-t]').forEach(c => c.checked = !!(g.tipos || {})[c.dataset.t]);
 }
+function avisoToken(t){
+  const el = $('avisoToken'); if (!t) return el.classList.add('oculto');
+  let txt = '';
+  if (t.ok === false) txt = `⚠️ ${t.motivo}. "Pedir actualización" y "Guardar" no funcionarán hasta que pongas un token nuevo en Vercel (GITHUB_TOKEN).`;
+  else if (t.dias != null && t.dias <= 30) txt = `⚠️ El token de GitHub caduca ${t.dias <= 0 ? 'hoy' : 'en ' + t.dias + ' días'} (${new Date(t.caduca).toLocaleDateString('es-ES')}). Créalo de nuevo antes, o "Pedir actualización" y "Guardar" dejarán de funcionar.`;
+  el.textContent = txt; el.classList.toggle('oculto', !txt);
+  if (t.caduca) $('tokenInfo').textContent = `Token de GitHub válido hasta el ${new Date(t.caduca).toLocaleDateString('es-ES')}.`;
+  else if (t.ok) $('tokenInfo').textContent = 'Token de GitHub válido (sin fecha de caducidad).';
+}
 function cargarGrupos(j){
+  avisoToken(j.token);
   GRUPOS = j.grupos || {};
   $('canalJefes').textContent = (GRUPOS.jefes || {}).canal || '—';
   $('canalVol').textContent = (GRUPOS.voluntarios || {}).canal || '—';
