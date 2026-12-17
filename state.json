@@ -415,16 +415,7 @@
   "nivel_manana": 0
  },
  "noticias": {
-  "recientes": [
-   {
-    "fecha": "2026-12-17T11:54:54+00:00",
-    "id": "CBMiaEFVX3lxTE1jd0pEekhPUFR3SG9OaERzOGJfZmV0Z1lESTZ1cVRqSllnT2V5TlhHcHhBZ09Wc0lPYzNkNGVqWk5MX2haSUthYlUtUlpubzlldDEwUVFRd1RiM2dNTHZjNzVsRDlrYWRp",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jd0pEekhPUFR3SG9OaERzOGJfZmV0Z1lESTZ1cVRqSllnT2V5TlhHcHhBZ09Wc0lPYzNkNGVqWk5MX2haSUthYlUtUlpubzlldDEwUVFRd1RiM2dNTHZjNzVsRDlrYWRp?oc=5",
-    "medio": "El Diario de Madrid",
-    "titulo": "Manzanares en Rivas",
-    "web": "https://www.eldiariodemadrid.es"
-   }
-  ],
+  "recientes": [],
   "vistas": {
    "CBMiaEFVX3lxTE1jd0pEekhPUFR3SG9OaERzOGJfZmV0Z1lESTZ1cVRqSllnT2V5TlhHcHhBZ09Wc0lPYzNkNGVqWk5MX2haSUthYlUtUlpubzlldDEwUVFRd1RiM2dNTHZjNzVsRDlrYWRp": "2026-12-17T11:54:54+00:00"
   }
