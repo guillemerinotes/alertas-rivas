@@ -357,6 +357,27 @@ def cargar_grupos() -> list:
     return out
 
 
+APP_API = "https://riv-alert.vercel.app/api/accion"
+
+
+def registrar_historial(entradas: list[dict], clave: str) -> None:
+    """Guarda las alertas enviadas en el almacén privado de la app.
+    La petición va firmada (HMAC-SHA256) con el canal personal, que solo conocen el vigilante y la app."""
+    import hashlib
+    import hmac
+    import urllib.request
+    cuerpo = json.dumps({"accion": "registrar", "entradas": entradas}, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    firma = hmac.new(clave.encode("utf-8"), cuerpo, hashlib.sha256).hexdigest()
+    req = urllib.request.Request(APP_API, data=cuerpo, method="POST",
+                                 headers={"Content-Type": "application/json", "X-Firma": firma,
+                                          "User-Agent": "riv-alert-vigilante"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            r.read()
+    except Exception as e:  # noqa: BLE001 - el historial no debe parar las alertas
+        print(f"[aviso] historial no guardado: {e}", file=sys.stderr)
+
+
 def tipo_de(m: dict) -> str:
     tags = set(m.get("tags", []))
     for t, clave in (("evento-comunicado", "comunicado"), ("evento-resumen", "resumen"), ("evento-noticia", "noticias"),
@@ -550,7 +571,6 @@ def main() -> int:
     mensajes = [(c, m) for _, c, m in envios]
 
     # Historial de lo enviado automáticamente (una entrada por notificación, con los grupos que la recibieron)
-    hist = st.setdefault("historial", [])
     por_titulo: dict[str, dict] = {}
     for quien, _c, msg in envios:
         if any(t in msg.get("tags", []) for t in ("evento-prueba",)):
@@ -561,8 +581,10 @@ def main() -> int:
                                                  "tipo": tipo_de(msg), "para": []})
         if quien != "yo" and quien not in e["para"]:
             e["para"].append(quien)
-    hist.extend(por_titulo.values())
-    st["historial"] = hist[-200:]
+    # El historial ya no se guarda en el repositorio (es público): se pasa al almacén privado de la app.
+    entradas = st.pop("historial", []) + list(por_titulo.values())   # lo antiguo se traslada una sola vez
+    if entradas:
+        registrar_historial(entradas[-50:], topic)
 
     hb = st.get("heartbeat") or ""
     if not hb or datetime.fromisoformat(hb) < ahora - timedelta(days=20):

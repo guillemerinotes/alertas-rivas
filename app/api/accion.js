@@ -143,6 +143,26 @@ export default async function handler(req, res) {
 
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
 
+  // Registro de alertas automáticas desde el vigilante (firmado con el canal personal NTFY_TOPIC)
+  if (body.accion === "registrar") {
+    const clave = process.env.NTFY_TOPIC || "";
+    const firma = String(req.headers["x-firma"] || "");
+    const esperada = crypto.createHmac("sha256", clave).update(JSON.stringify(body)).digest("hex");
+    const crudo = typeof req.body === "string" ? req.body : null;
+    const esperadaCruda = crudo ? crypto.createHmac("sha256", clave).update(crudo).digest("hex") : "";
+    const ok = clave && firma.length === 64 && [esperada, esperadaCruda].some((e) => e && crypto.timingSafeEqual(Buffer.from(e), Buffer.from(firma)));
+    if (!ok) return res.status(401).json({ error: "Firma no válida" });
+    const entradas = (Array.isArray(body.entradas) ? body.entradas : []).slice(0, 50);
+    for (const e of entradas) {
+      const ts = new Date(e.ts || Date.now()).toISOString();
+      await guardar(`auto/${ts.replace(/[:.]/g, "-")}-${crypto.randomBytes(3).toString("hex")}.json`, {
+        ts, titulo: String(e.titulo || "").slice(0, 250), texto: String(e.texto || "").slice(0, 800),
+        nivel: String(e.nivel || ""), tipo: String(e.tipo || ""), para: (e.para || []).map(String).slice(0, 5),
+      });
+    }
+    return res.status(200).json({ ok: true, guardadas: entradas.length });
+  }
+
   // Respuesta de disponibilidad a un comunicado (sin contraseña: el id del comunicado hace de llave)
   if (body.accion === "ver_comunicado" || body.accion === "responder") {
     if (!idValido(body.id)) return res.status(400).json({ error: "Comunicado no válido" });
@@ -239,7 +259,9 @@ export default async function handler(req, res) {
         const blobs = (await listar("comunicados/")).sort((a, b) => b.pathname.localeCompare(a.pathname)).slice(0, 30);
         const coms = (await Promise.all(blobs.map((b) => leer(b.pathname).catch(() => null)))).filter(Boolean);
         const conRespuestas = await Promise.all(coms.map(async (c) => ({ ...c, respuestas: await respuestasDe(c.id).catch(() => []) })));
-        return res.status(200).json({ ok: true, comunicados: conRespuestas });
+        const autos = (await listar("auto/")).sort((a, b) => b.pathname.localeCompare(a.pathname)).slice(0, 100);
+        const auto = (await Promise.all(autos.map((b) => leer(b.pathname).catch(() => null)))).filter(Boolean);
+        return res.status(200).json({ ok: true, comunicados: conRespuestas, auto });
       }
 
       case "borrar_comunicado": {

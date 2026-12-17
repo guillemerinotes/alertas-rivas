@@ -559,6 +559,7 @@ async function cargarHistorial(){
   try {
     const j = await accion({accion:'historial'});
     const cs = j.comunicados || [];
+    HIST_AUTO = j.auto || [];
     $('histCom').innerHTML = cs.length ? cs.map(c => {
       const r = c.respuestas || [];
       const si = r.filter(x => x.estado === 'disponible'), mi = r.filter(x => x.estado === 'minutos'), no = r.filter(x => x.estado === 'no');
@@ -656,7 +657,6 @@ async function cargarDatos(){
     $('meta').textContent = `Datos de ${fmt(d.actualizado)} (hace ${mins} min)` + (mins > 40 ? ' ⚠️ antiguos' : '');
     datosAntiguos(mins > 40 ? `Los datos no se actualizan desde hace ${mins >= 120 ? Math.round(mins/60) + ' horas' : mins + ' minutos'} (${fmt(d.actualizado)}).` : null);
     pintarPrevision(d);
-    HIST_AUTO = d.historial || [];
     let peor = 0;
     const av = (d.avisos || []).sort((a,b) => NIV[b.nivel]-NIV[a.nivel]);
     av.forEach(a => peor = Math.max(peor, NIV[a.nivel] || 0));
