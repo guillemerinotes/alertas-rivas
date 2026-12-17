@@ -308,7 +308,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -316,7 +316,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.419
+   "valor": 0.421
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -336,7 +336,7 @@
    "desc": "Manzanares en Rivas-Vaciamadrid",
    "nivel": 0,
    "nombre": "MANZANARES EN RIVAS - VACIAMADRID",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     1.92,
@@ -344,7 +344,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.613
+   "valor": 0.615
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -358,7 +358,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.564
+   "valor": 558.561
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -372,7 +372,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.339
+   "valor": 587.338
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -423,7 +423,8 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
   "SAIH Tajo": 0
  },
  "sismos": {},
