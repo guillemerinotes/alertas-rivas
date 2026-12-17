@@ -295,6 +295,9 @@ class TestNoticiasMunicipio(unittest.TestCase):
             "Incendio en una nave de Rivas Vaciamadrid": True,
             "Los vecinos de Rivas alertan sobre el ruido": False,
             "Entrevista a María de Rivas Gómez sobre el incendio": False,
+            "Manzanares en Rivas": False,
+            "El Jarama a su paso por Rivas": False,
+            "Crecida del Jarama en Rivas": True,
         }
         for t, esperado in casos.items():
             self.assertEqual(noticias.relevante({"titulo": t}), esperado, t)

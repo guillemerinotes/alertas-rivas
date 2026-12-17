@@ -32,7 +32,7 @@ RE_PERSONA = re.compile(r"\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+\s+Rivas\b(?![\s\
 # Emergencia de verdad: "alerta" o "aviso" solo cuentan con color o con "por" ("alerta sobre..." no vale).
 RE_EMERG = re.compile(
     r"inund|desbord|crecid|aemet|lluvi|tormenta|temporal|borrasca|nieve|nevad|granizo|riada|"
-    r"rachas?\b|vendaval|incendi|fuego|terremoto|se[ií]smo|sismo|r[ií]o manzanares|r[ií]o jarama|\bmanzanares\b|\bjarama\b|"
+    r"rachas?\b|vendaval|incendi|fuego|terremoto|se[ií]smo|sismo|"
     r"\b112\b|evacu|desaloj|emergencia|protecci[oó]n civil|bomberos|"
     r"(?:aviso|alerta)s?\s+(?:amarill|naranja|roj|por\b|de (?:inundaci|desbord|crecid|lluvi|tormenta|nieve|viento|incendi))|"
     r"cortad[ao]s?\s+(?:al tr[aá]fico|por)|corte de (?:la )?(?:carretera|tr[aá]fico|luz|agua|suministro)", re.I)

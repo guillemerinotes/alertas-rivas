@@ -472,7 +472,7 @@ def main() -> int:
             fn()
             if salud.get(nombre, 0) >= 3:
                 mensajes.append({"title": f"{comun.MARCA} · {nombre} vuelve a responder", "priority": 2,
-                                 "message": "La fuente vuelve a funcionar.", "tags": ["white_check_mark", "nivel-normalidad"],
+                                 "message": "La fuente vuelve a funcionar.", "tags": ["white_check_mark", "nivel-normalidad", "evento-sistema"],
                                  "click": PANEL_URL})
             salud[nombre] = 0
             salud.pop(nombre + " · último error", None)
