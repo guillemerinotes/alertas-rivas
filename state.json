@@ -308,7 +308,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -316,7 +316,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.417
+   "valor": 0.416
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -344,7 +344,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.51
+   "valor": 0.488
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -358,7 +358,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.499
+   "valor": 558.497
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -378,7 +378,7 @@
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -392,7 +392,7 @@
    "desc": "Jarama en Algete",
    "nivel": 0,
    "nombre": "JARAMA EN ALGETE",
-   "tendencia": "Ascendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.45,
@@ -414,7 +414,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.651
+   "valor": 0.652
   }
  },
  "rios_fallos": 0,
@@ -423,7 +423,8 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
   "SAIH Tajo": 0
  },
  "sismos": {},
