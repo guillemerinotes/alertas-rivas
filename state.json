@@ -344,7 +344,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.522
+   "valor": 0.51
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -364,7 +364,7 @@
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Ascendente",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -372,13 +372,13 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.305
+   "valor": 587.299
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Descendente",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -386,13 +386,13 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.25
+   "valor": 0.26
   },
   "R051": {
    "desc": "Jarama en Algete",
    "nivel": 0,
    "nombre": "JARAMA EN ALGETE",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.45,
@@ -400,13 +400,13 @@
     2.15
    ],
    "unidad": "m",
-   "valor": 0.535
+   "valor": 0.536
   },
   "R061": {
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.71,
@@ -414,7 +414,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.65
+   "valor": 0.651
   }
  },
  "rios_fallos": 0,
