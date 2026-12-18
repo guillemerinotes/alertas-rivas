@@ -10,7 +10,7 @@
    "nivel": "amarillo",
    "onset": "2026-12-19T12:00:00+01:00",
    "probabilidad": "40%-70%",
-   "rivas": "racha máx. 61 km/h",
+   "rivas": "racha máx. 70 km/h",
    "valor": "70 km/h",
    "zona": "722802",
    "zona_nombre": "Metropolitana y Henares"
@@ -284,7 +284,7 @@
    "CBMiaEFVX3lxTE1jd0pEekhPUFR3SG9OaERzOGJfZmV0Z1lESTZ1cVRqSllnT2V5TlhHcHhBZ09Wc0lPYzNkNGVqWk5MX2haSUthYlUtUlpubzlldDEwUVFRd1RiM2dNTHZjNzVsRDlrYWRp": "2026-12-17T11:54:54+00:00"
   }
  },
- "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 33 h",
+ "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
   "error": null,
   "fuente": "AEMET (oficial)"
@@ -423,8 +423,7 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 1,
-  "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "Noticias": 0,
   "SAIH Tajo": 0
  },
  "sismos": {},
