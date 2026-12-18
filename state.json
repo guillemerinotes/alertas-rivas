@@ -302,7 +302,7 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.562
+   "valor": 0.56
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
@@ -316,13 +316,13 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.437
+   "valor": 0.44
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN MEJORADA - S.FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     1.27,
@@ -330,13 +330,13 @@
     1.75
    ],
    "unidad": "m",
-   "valor": 0.389
+   "valor": 0.384
   },
   "AR18": {
    "desc": "Manzanares en Rivas-Vaciamadrid",
    "nivel": 0,
    "nombre": "MANZANARES EN RIVAS - VACIAMADRID",
-   "tendencia": "Ascendente",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     1.92,
@@ -344,7 +344,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.589
+   "valor": 0.587
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -372,7 +372,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.292
+   "valor": 587.293
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -406,7 +406,7 @@
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.71,
