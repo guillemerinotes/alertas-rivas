@@ -302,7 +302,7 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.509
+   "valor": 0.506
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
@@ -344,7 +344,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.572
+   "valor": 0.569
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -358,13 +358,13 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.564
+   "valor": 558.561
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     588.44,
@@ -372,7 +372,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.292
+   "valor": 587.293
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
