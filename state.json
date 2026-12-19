@@ -302,7 +302,7 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.5
+   "valor": 0.498
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
@@ -344,7 +344,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.508
+   "valor": 0.509
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -358,7 +358,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.557
+   "valor": 558.553
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -378,7 +378,7 @@
    "desc": "Manzanares en Colmenar Viejo",
    "nivel": 0,
    "nombre": "MANZANARES EN COLMENAR VIEJO - PUENTE BATÁN",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     1.0,
@@ -386,7 +386,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.26
+   "valor": 0.27
   },
   "R051": {
    "desc": "Jarama en Algete",
@@ -414,7 +414,7 @@
     2.23
    ],
    "unidad": "m",
-   "valor": 0.675
+   "valor": 0.674
   }
  },
  "rios_fallos": 0,
