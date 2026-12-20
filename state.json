@@ -284,7 +284,7 @@
     2.3
    ],
    "unidad": "m",
-   "valor": 0.483
+   "valor": 0.482
   },
   "AR16": {
    "desc": "Jarama en Valdepeñas de la Sierra",
@@ -304,7 +304,7 @@
    "desc": "Jarama en Mejorada–San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN MEJORADA - S.FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "rivas",
    "umbrales": [
     1.27,
@@ -312,7 +312,7 @@
     1.75
    ],
    "unidad": "m",
-   "valor": 0.403
+   "valor": 0.404
   },
   "AR18": {
    "desc": "Manzanares en Rivas-Vaciamadrid",
@@ -326,13 +326,13 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.594
+   "valor": 0.6
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -340,13 +340,13 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.593
+   "valor": 558.596
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
    "nivel": 0,
    "nombre": "MANZANARES EN PTE. SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Ascendente",
    "tramo": "arriba",
    "umbrales": [
     588.44,
