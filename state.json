@@ -298,7 +298,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.458
+   "valor": 0.459
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -326,7 +326,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.462
+   "valor": 0.489
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -340,7 +340,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.561
+   "valor": 558.566
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
