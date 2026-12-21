@@ -304,7 +304,7 @@
    "desc": "Jarama en Mejorada–San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN MEJORADA - S.FERNANDO",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "rivas",
    "umbrales": [
     1.27,
@@ -326,7 +326,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.53
+   "valor": 0.521
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -340,7 +340,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.534
+   "valor": 558.531
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -354,7 +354,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.304
+   "valor": 587.305
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -388,7 +388,7 @@
    "desc": "Henares en Humanes",
    "nivel": 0,
    "nombre": "HENARES EN HUMANES",
-   "tendencia": "Descendente",
+   "tendencia": "Estable",
    "tramo": "arriba",
    "umbrales": [
     1.71,
@@ -405,7 +405,8 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
   "SAIH Tajo": 0
  },
  "sismos": {},
