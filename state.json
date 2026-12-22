@@ -402,11 +402,12 @@
  "rios_fallos": 0,
  "salud": {
   "AEMET avisos": 0,
-  "AEMET incendios": 0,
+  "AEMET incendios": 1,
+  "AEMET incendios · último error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 46,
+  "SAIH Tajo": 47,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
