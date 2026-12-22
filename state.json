@@ -266,7 +266,7 @@
   "recientes": [],
   "vistas": {}
  },
- "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 35 h",
+ "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 34 h",
  "prevision_meta": {
   "error": null,
   "fuente": "AEMET (oficial)"
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 53,
+  "SAIH Tajo": 54,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
