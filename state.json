@@ -266,7 +266,7 @@
   "recientes": [],
   "vistas": {}
  },
- "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
+ "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 35 h",
  "prevision_meta": {
   "error": null,
   "fuente": "AEMET (oficial)"
@@ -290,7 +290,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -298,7 +298,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.459
+   "valor": 0.458
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -326,7 +326,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.415
+   "valor": 0.399
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
