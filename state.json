@@ -326,13 +326,13 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.524
+   "valor": 0.499
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
    "nivel": 0,
    "nombre": "JARAMA EN SAN FERNANDO",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "rivas",
    "umbrales": [
     559.55,
@@ -340,7 +340,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.521
+   "valor": 558.514
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -354,7 +354,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.305
+   "valor": 587.304
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
