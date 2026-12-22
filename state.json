@@ -290,7 +290,7 @@
    "desc": "Jarama en Valdepeñas de la Sierra",
    "nivel": 0,
    "nombre": "JARAMA EN VALDEPEÐAS",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     2.11,
@@ -298,7 +298,7 @@
     3.5
    ],
    "unidad": "m",
-   "valor": 0.459
+   "valor": 0.458
   },
   "AR17": {
    "desc": "Jarama en Mejorada–San Fernando",
@@ -326,7 +326,7 @@
     2.66
    ],
    "unidad": "m",
-   "valor": 0.555
+   "valor": 0.562
   },
   "MC02": {
    "desc": "Jarama en San Fernando",
@@ -340,7 +340,7 @@
     560.7
    ],
    "unidad": "m",
-   "valor": 558.568
+   "valor": 558.564
   },
   "MC03": {
    "desc": "Manzanares en Puente de San Fernando (Madrid)",
@@ -354,7 +354,7 @@
     589.24
    ],
    "unidad": "m",
-   "valor": 587.302
+   "valor": 587.304
   },
   "R018": {
    "desc": "Manzanares en Colmenar Viejo",
@@ -374,7 +374,7 @@
    "desc": "Jarama en Algete",
    "nivel": 0,
    "nombre": "JARAMA EN ALGETE",
-   "tendencia": "Estable",
+   "tendencia": "Descendente",
    "tramo": "arriba",
    "umbrales": [
     1.45,
@@ -382,7 +382,7 @@
     2.15
    ],
    "unidad": "m",
-   "valor": 0.553
+   "valor": 0.552
   },
   "R061": {
    "desc": "Henares en Humanes",
@@ -405,7 +405,7 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 1,
+  "Noticias": 2,
   "Noticias · último error": "HTTPError: HTTP Error 429: Too Many Requests",
   "SAIH Tajo": 0
  },
