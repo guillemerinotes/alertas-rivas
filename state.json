@@ -125,9 +125,9 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 14.0,
     "semana_pct": 60.87,
-    "tr_fecha": "2026-12-30T00:00:00",
-    "tr_hm3": 14.63,
-    "tr_pct": 65.34,
+    "tr_fecha": "2026-12-30T00:45:00",
+    "tr_hm3": 14.66,
+    "tr_pct": 65.48,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1219-el-villar.html"
    },
@@ -157,14 +157,14 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 36.0,
     "semana_pct": 87.8,
-    "tr_fecha": "2026-12-30T00:00:00",
+    "tr_fecha": "2026-12-30T00:45:00",
     "tr_hm3": 35.82,
     "tr_pct": 86.65,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1046-pedrezuela.html"
    },
    {
-    "desembalse": 0.64,
+    "desembalse": 0.63,
     "desembalse_antes": 0.63,
     "desembalse_fecha": "2026-12-30T00:00:00",
     "desembalse_tend": "estable",
@@ -226,7 +226,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1798587096.9196782
+  "t": 1798590704.5356321
  },
  "embalses_flags": {},
  "heartbeat": "2026-12-21T12:11:04.816206+00:00",
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1112,
+  "SAIH Tajo": 1113,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
