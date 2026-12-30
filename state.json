@@ -125,9 +125,9 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 14.0,
     "semana_pct": 60.87,
-    "tr_fecha": "2026-12-30T02:45:00",
-    "tr_hm3": 14.76,
-    "tr_pct": 65.92,
+    "tr_fecha": "2026-12-30T03:45:00",
+    "tr_hm3": 14.8,
+    "tr_pct": 66.1,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1219-el-villar.html"
    },
@@ -157,7 +157,7 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 36.0,
     "semana_pct": 87.8,
-    "tr_fecha": "2026-12-30T02:45:00",
+    "tr_fecha": "2026-12-30T03:45:00",
     "tr_hm3": 35.82,
     "tr_pct": 86.65,
     "tramo": "jarama",
@@ -226,7 +226,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1798598491.2355938
+  "t": 1798602687.2027845
  },
  "embalses_flags": {},
  "heartbeat": "2026-12-21T12:11:04.816206+00:00",
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1133,
+  "SAIH Tajo": 1134,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
