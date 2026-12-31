@@ -36,7 +36,7 @@
     "url": "https://www.embalses.net/pantano-1013-santillana.html"
    },
    {
-    "desembalse": 1.04,
+    "desembalse": 1.02,
     "desembalse_antes": 0.96,
     "desembalse_fecha": "2026-12-31T00:00:00",
     "desembalse_tend": "estable",
@@ -52,7 +52,7 @@
     "url": "https://www.embalses.net/pantano-1045-el-pardo.html"
    },
    {
-    "desembalse": 0.46,
+    "desembalse": 0.47,
     "desembalse_antes": 0.46,
     "desembalse_fecha": "2026-12-31T00:00:00",
     "desembalse_tend": "estable",
@@ -125,7 +125,7 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 14.0,
     "semana_pct": 60.87,
-    "tr_fecha": "2026-12-31T00:00:00",
+    "tr_fecha": "2026-12-31T00:45:00",
     "tr_hm3": 15.21,
     "tr_pct": 67.93,
     "tramo": "jarama",
@@ -142,8 +142,8 @@
     "semana_hm3": 265.0,
     "semana_pct": 62.21,
     "tr_fecha": "2026-12-31T00:00:00",
-    "tr_hm3": 264.24,
-    "tr_pct": 62.03,
+    "tr_hm3": 264.27,
+    "tr_pct": 62.04,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-908-el-atazar.html"
    },
@@ -157,14 +157,14 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 36.0,
     "semana_pct": 87.8,
-    "tr_fecha": "2026-12-31T00:00:00",
-    "tr_hm3": 35.86,
-    "tr_pct": 86.74,
+    "tr_fecha": "2026-12-31T00:45:00",
+    "tr_hm3": 35.82,
+    "tr_pct": 86.65,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1046-pedrezuela.html"
    },
    {
-    "desembalse": 0.62,
+    "desembalse": 0.63,
     "desembalse_antes": 0.63,
     "desembalse_fecha": "2026-12-31T00:00:00",
     "desembalse_tend": "estable",
@@ -203,7 +203,7 @@
     "semana_hm3": 101.0,
     "semana_pct": 56.11,
     "tr_fecha": "2026-12-31T00:00:00",
-    "tr_hm3": 101.14,
+    "tr_hm3": 101.13,
     "tr_pct": 56.19,
     "tramo": "henares",
     "url": "https://www.embalses.net/pantano-887-alcorlo.html"
@@ -226,7 +226,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1798673524.485025
+  "t": 1798677704.402352
  },
  "embalses_flags": {},
  "heartbeat": "2026-12-21T12:11:04.816206+00:00",
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1260,
+  "SAIH Tajo": 1261,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
