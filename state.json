@@ -232,29 +232,29 @@
  "heartbeat": "2026-12-21T12:11:04.816206+00:00",
  "incendios": {
   "archivos": [
-   "down_20261231_peligro_c_D00.qml",
-   "down_20261231_peligro_c_D00.sld",
-   "down_20261231_peligro_c_D00.tif",
-   "down_20261231_peligro_c_D01.qml",
-   "down_20261231_peligro_c_D01.sld",
-   "down_20261231_peligro_c_D01.tif",
-   "down_20261231_peligro_c_D02.qml",
-   "down_20261231_peligro_c_D02.sld",
-   "down_20261231_peligro_c_D02.tif",
-   "down_20261231_peligro_c_D03.qml",
-   "down_20261231_peligro_c_D03.sld",
-   "down_20261231_peligro_c_D03.tif"
+   "down_20270101_peligro_c_D00.qml",
+   "down_20270101_peligro_c_D00.sld",
+   "down_20270101_peligro_c_D00.tif",
+   "down_20270101_peligro_c_D01.qml",
+   "down_20270101_peligro_c_D01.sld",
+   "down_20270101_peligro_c_D01.tif",
+   "down_20270101_peligro_c_D02.qml",
+   "down_20270101_peligro_c_D02.sld",
+   "down_20270101_peligro_c_D02.tif",
+   "down_20270101_peligro_c_D03.qml",
+   "down_20270101_peligro_c_D03.sld",
+   "down_20270101_peligro_c_D03.tif"
   ],
   "clase": 1,
   "dias": {
-   "2026-12-31": "bajo",
    "2027-01-01": "bajo",
    "2027-01-02": "bajo",
    "2027-01-03": "bajo",
    "2027-01-04": "bajo",
    "2027-01-05": "bajo",
    "2027-01-06": "bajo",
-   "2027-01-07": "bajo"
+   "2027-01-07": "bajo",
+   "2027-01-08": "bajo"
   },
   "fecha": "2027-01-01",
   "hoy": "bajo",
@@ -268,7 +268,7 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: TimeoutError: The read operation timed out",
+  "error": "AEMET: HTTPError: HTTP Error 500: Internal Server Error",
   "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1523,
+  "SAIH Tajo": 1524,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
