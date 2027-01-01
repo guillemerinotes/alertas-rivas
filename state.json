@@ -30,13 +30,13 @@
     "semana_hm3": 57.0,
     "semana_pct": 62.64,
     "tr_fecha": "2027-01-01T00:00:00",
-    "tr_hm3": 56.6,
-    "tr_pct": 62.14,
+    "tr_hm3": 56.57,
+    "tr_pct": 62.1,
     "tramo": "manzanares",
     "url": "https://www.embalses.net/pantano-1013-santillana.html"
    },
    {
-    "desembalse": 1.06,
+    "desembalse": 1.04,
     "desembalse_antes": 1.02,
     "desembalse_fecha": "2027-01-01T00:00:00",
     "desembalse_tend": "estable",
@@ -125,9 +125,9 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 14.0,
     "semana_pct": 60.87,
-    "tr_fecha": "2027-01-01T00:00:00",
-    "tr_hm3": 15.05,
-    "tr_pct": 67.22,
+    "tr_fecha": "2027-01-01T00:45:00",
+    "tr_hm3": 15.04,
+    "tr_pct": 67.17,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1219-el-villar.html"
    },
@@ -157,7 +157,7 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 36.0,
     "semana_pct": 87.8,
-    "tr_fecha": "2027-01-01T00:00:00",
+    "tr_fecha": "2027-01-01T00:45:00",
     "tr_hm3": 35.82,
     "tr_pct": 86.65,
     "tramo": "jarama",
@@ -203,7 +203,7 @@
     "semana_hm3": 101.0,
     "semana_pct": 56.11,
     "tr_fecha": "2027-01-01T00:00:00",
-    "tr_hm3": 101.21,
+    "tr_hm3": 101.2,
     "tr_pct": 56.23,
     "tramo": "henares",
     "url": "https://www.embalses.net/pantano-887-alcorlo.html"
@@ -226,7 +226,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1798759313.455907
+  "t": 1798763509.1785254
  },
  "embalses_flags": {},
  "heartbeat": "2026-12-21T12:11:04.816206+00:00",
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1405,
+  "SAIH Tajo": 1406,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
