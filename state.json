@@ -125,9 +125,9 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 14.0,
     "semana_pct": 60.87,
-    "tr_fecha": "2027-01-01T20:45:00",
-    "tr_hm3": 14.88,
-    "tr_pct": 66.46,
+    "tr_fecha": "2027-01-01T21:45:00",
+    "tr_hm3": 14.86,
+    "tr_pct": 66.37,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1219-el-villar.html"
    },
@@ -157,7 +157,7 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 36.0,
     "semana_pct": 87.8,
-    "tr_fecha": "2027-01-01T20:45:00",
+    "tr_fecha": "2027-01-01T21:45:00",
     "tr_hm3": 35.82,
     "tr_pct": 86.65,
     "tramo": "jarama",
@@ -166,16 +166,16 @@
    {
     "desembalse": 0.62,
     "desembalse_antes": 0.63,
-    "desembalse_fecha": "2027-01-01T20:00:00",
+    "desembalse_fecha": "2027-01-01T21:00:00",
     "desembalse_tend": "estable",
     "nombre": "Beleña",
     "rio": "Sorbe → Henares",
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 26.0,
     "semana_pct": 49.06,
-    "tr_fecha": "2027-01-01T20:00:00",
-    "tr_hm3": 26.44,
-    "tr_pct": 49.7,
+    "tr_fecha": "2027-01-01T21:00:00",
+    "tr_hm3": 26.45,
+    "tr_pct": 49.72,
     "tramo": "henares",
     "url": "https://www.embalses.net/pantano-920-belena.html"
    },
@@ -226,7 +226,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1798834912.8099399
+  "t": 1798839096.465311
  },
  "embalses_flags": {},
  "heartbeat": "2026-12-21T12:11:04.816206+00:00",
@@ -268,7 +268,7 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: Error al obtener los datos",
+  "error": "AEMET: HTTPError: HTTP Error 502: Bad Gateway",
   "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1534,
+  "SAIH Tajo": 1535,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
