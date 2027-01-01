@@ -256,7 +256,7 @@
    "2027-01-07": "bajo",
    "2027-01-08": "bajo"
   },
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "hoy": "bajo",
   "manana": "bajo",
   "nivel": 0,
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1544,
+  "SAIH Tajo": 1545,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
