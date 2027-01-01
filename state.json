@@ -268,7 +268,7 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: Error al obtener los datos",
+  "error": "AEMET: TimeoutError: The read operation timed out",
   "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
@@ -405,8 +405,9 @@
   "AEMET incendios": 0,
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
-  "Noticias": 0,
-  "SAIH Tajo": 1456,
+  "Noticias": 1,
+  "Noticias · último error": "HTTPError: HTTP Error 503: Service Unavailable",
+  "SAIH Tajo": 1457,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
