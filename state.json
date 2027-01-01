@@ -30,13 +30,13 @@
     "semana_hm3": 57.0,
     "semana_pct": 62.64,
     "tr_fecha": "2027-01-01T06:00:00",
-    "tr_hm3": 56.6,
-    "tr_pct": 62.14,
+    "tr_hm3": 56.54,
+    "tr_pct": 62.07,
     "tramo": "manzanares",
     "url": "https://www.embalses.net/pantano-1013-santillana.html"
    },
    {
-    "desembalse": 1.03,
+    "desembalse": 1.04,
     "desembalse_antes": 1.01,
     "desembalse_fecha": "2027-01-01T06:00:00",
     "desembalse_tend": "estable",
@@ -52,7 +52,7 @@
     "url": "https://www.embalses.net/pantano-1045-el-pardo.html"
    },
    {
-    "desembalse": 0.59,
+    "desembalse": 0.58,
     "desembalse_antes": 0.46,
     "desembalse_fecha": "2027-01-01T06:00:00",
     "desembalse_tend": "estable",
@@ -125,9 +125,9 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 14.0,
     "semana_pct": 60.87,
-    "tr_fecha": "2027-01-01T06:00:00",
-    "tr_hm3": 14.99,
-    "tr_pct": 66.95,
+    "tr_fecha": "2027-01-01T07:45:00",
+    "tr_hm3": 14.98,
+    "tr_pct": 66.9,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1219-el-villar.html"
    },
@@ -142,7 +142,7 @@
     "semana_hm3": 265.0,
     "semana_pct": 62.21,
     "tr_fecha": "2027-01-01T06:00:00",
-    "tr_hm3": 264.01,
+    "tr_hm3": 264.03,
     "tr_pct": 61.98,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-908-el-atazar.html"
@@ -157,14 +157,14 @@
     "semana_fecha": "2026-12-28T00:00:00",
     "semana_hm3": 36.0,
     "semana_pct": 87.8,
-    "tr_fecha": "2027-01-01T06:00:00",
+    "tr_fecha": "2027-01-01T07:45:00",
     "tr_hm3": 35.82,
     "tr_pct": 86.65,
     "tramo": "jarama",
     "url": "https://www.embalses.net/pantano-1046-pedrezuela.html"
    },
    {
-    "desembalse": 0.64,
+    "desembalse": 0.63,
     "desembalse_antes": 0.63,
     "desembalse_fecha": "2027-01-01T06:00:00",
     "desembalse_tend": "estable",
@@ -226,7 +226,7 @@
    }
   ],
   "fuente": "embalses.net",
-  "t": 1798782696.989354
+  "t": 1798786928.2534702
  },
  "embalses_flags": {},
  "heartbeat": "2026-12-21T12:11:04.816206+00:00",
@@ -268,7 +268,7 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: Error al obtener los datos",
+  "error": "AEMET: HTTPError: HTTP Error 500: Internal Server Error",
   "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1445,
+  "SAIH Tajo": 1446,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
