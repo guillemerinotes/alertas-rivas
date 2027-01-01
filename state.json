@@ -266,10 +266,10 @@
   "recientes": [],
   "vistas": {}
  },
- "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
+ "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 35 h",
  "prevision_meta": {
-  "error": "AEMET: HTTPError: HTTP Error 500: Internal Server Error",
-  "fuente": "Open-Meteo (modelos, no oficial)"
+  "error": null,
+  "fuente": "AEMET (oficial)"
  },
  "rios": {
   "AR13": {
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1448,
+  "SAIH Tajo": 1449,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
