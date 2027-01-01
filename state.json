@@ -268,7 +268,7 @@
  },
  "panel": "radar radar en la app (RainViewer); 12 imágenes; previsión 36 h",
  "prevision_meta": {
-  "error": "AEMET: HTTPError: HTTP Error 502: Bad Gateway",
+  "error": "AEMET: Error al obtener los datos",
   "fuente": "Open-Meteo (modelos, no oficial)"
  },
  "rios": {
@@ -406,7 +406,7 @@
   "Embalses (embalses.net)": 0,
   "IGN terremotos": 0,
   "Noticias": 0,
-  "SAIH Tajo": 1532,
+  "SAIH Tajo": 1533,
   "SAIH Tajo · último error": "URLError: <urlopen error timed out>"
  },
  "sismos": {},
